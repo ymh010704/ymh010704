@@ -22,7 +22,7 @@ VPC·Subnet·NAT Gateway·EC2·IAM을 Terraform 코드로 구현하고 배포·�
 ⭐ **영어 인싸되기** — Node.js · MySQL · Docker · AWS EC2<br/>
 졸업작품 영어 학습 웹 서비스. REST API와 MySQL 설계, Docker 기반 EC2 배포와 Nginx 리버스 프록시 (팀장·백엔드)
 
-> 자세한 내용과 시연 영상은 [포트폴리오 사이트](https://ymh-dev.vercel.app)에 있어요. -> ⚠️잠시 비활성화
+> 자세한 내용과 시연 영상은 [포트폴리오 사이트]에 있어요. -> ⚠️잠시 비활성화
 
 ---
 
